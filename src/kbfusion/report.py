@@ -398,6 +398,10 @@ def table_datasets(audit, out: Path):
              rf"{audit['pdb_drugs']} drugs & Treatment illustration: physician-assigned categories for "
              rf"{audit['pdb_mapped_diseases']} of the {audit['diseases']} pathologies ({audit['pdb_mapped_pairs']} "
              rf"drug--disease utilities, {audit['pdb_mapped_drugs']} drugs). \\",
+             rf"Human Disease Ontology & ICD-10 cross-references for {audit['do_pathologies']} "
+             rf"pathologies & Vocabulary crosswalk: resolves the ICD-10 code of each pathology to a "
+             rf"Disease Ontology identifier, so that the drug catalogue can be matched. "
+             rf"{audit['do_resolved']} pathologies resolved. \\",
              r"\bottomrule", r"\end{tabularx}"]
     (out / "datasets.tex").write_text("\n".join(lines) + "\n")
 

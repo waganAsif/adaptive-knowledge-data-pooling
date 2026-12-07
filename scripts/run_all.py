@@ -81,7 +81,11 @@ def main():
     Q, diseases, symptoms = data.as_arrays(table)
     labels = data.short_labels(evidences, symptoms)
     util = treatment.utility_table(catalog, disease_map)
+    resolved = [r.condition for r in disease_map.itertuples()
+                if r.doids and r.condition in set(table.index)]
     audit.update({
+        "do_pathologies": int(len(table.index)),
+        "do_resolved": int(len(resolved)),
         "pdb_pairs": int(len(catalog)),
         "pdb_diseases": int(catalog["doid_id"].nunique()),
         "pdb_drugs": int(catalog["drugbank_id"].nunique()),

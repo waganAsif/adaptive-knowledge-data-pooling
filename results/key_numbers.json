@@ -20,6 +20,8 @@
   "excluded_single_symptom_pathologies": [
    "Larygospasm"
   ],
+  "do_pathologies": 48,
+  "do_resolved": 11,
   "pdb_pairs": 1388,
   "pdb_diseases": 97,
   "pdb_drugs": 601,
