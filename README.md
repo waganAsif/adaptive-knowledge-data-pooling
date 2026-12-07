@@ -53,7 +53,7 @@ them all, keyed by model and training size.
 |---|---|---|---|
 | DDXPlus (Fansi Tchango et al., 2022) | knowledge table $P(s \mid d)$ and simulation template | [10.6084/m9.figshare.20043374](https://doi.org/10.6084/m9.figshare.20043374) | CC-BY |
 | PharmacotherapyDB 1.0 (Himmelstein et al., 2016) | treatment illustration | [10.6084/m9.figshare.3103054](https://doi.org/10.6084/m9.figshare.3103054) | CC0 1.0 |
-| Human Disease Ontology | resolves each ICD-10 code to a Disease Ontology identifier | [10.1093/nar/gkab1063](https://doi.org/10.1093/nar/gkab1063) | CC-BY 4.0 |
+| Human Disease Ontology | resolves each ICD-10 code to a Disease Ontology identifier | [10.1093/nar/gkab1063](https://doi.org/10.1093/nar/gkab1063) | CC0 1.0 |
 
 DDXPlus records are synthetic. Every patient in it was generated from a medical
 knowledge base, so no individual-level human data enters this study at any
