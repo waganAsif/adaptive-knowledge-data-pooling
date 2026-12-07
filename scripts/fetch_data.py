@@ -31,10 +31,12 @@ PHARMACOTHERAPYDB = (
     "https://raw.githubusercontent.com/dhimmel/indications/v1.0/catalog/indications.tsv",
 )
 
-# Human Disease Ontology, CC0 1.0, used only to resolve ICD-10 codes to DO identifiers.
+# Human Disease Ontology release 2026-11-30, DOI 10.5281/zenodo.24700058, CC0 1.0,
+# used only to resolve ICD-10 codes to DO identifiers.
 DISEASE_ONTOLOGY = (
     "doid.obo",
-    "https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/main/src/ontology/doid.obo",
+    "https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/"
+    "v2026-11-30/src/ontology/doid.obo",
 )
 
 
