@@ -1,7 +1,7 @@
 {
   "title": "Sample-size-adaptive fusion of expert knowledge and scarce patient data for symptom-based diagnosis: code and data",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Code, processed data and notebook that reproduce every result of the paper comparing arithmetic and geometric pooling of a disease-symptom knowledge base with scarce patient data in Naive Bayes diagnosis. The knowledge table and the simulation template are derived from DDXPlus (CC-BY), whose records are synthetic. The treatment illustration uses PharmacotherapyDB 1.0 (CC0) and the Human Disease Ontology release 2026-11-30 (CC0 1.0).",
   "creators": [
     {

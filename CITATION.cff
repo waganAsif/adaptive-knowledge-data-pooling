@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Sample-size-adaptive fusion of expert knowledge and scarce patient data for symptom-based diagnosis: code and data"
-version: 1.0.0
-date-released: 2026-12-07
+version: 1.0.1
+date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/waganAsif/adaptive-knowledge-data-pooling"
 authors:
