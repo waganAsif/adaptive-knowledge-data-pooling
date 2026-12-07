@@ -1,0 +1,166 @@
+{
+ "E_1": {
+  "name": "E_1",
+  "code_question": "E_1",
+  "question_fr": "Do you have a cough?",
+  "question_en": "Do you have a cough?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_2": {
+  "name": "E_2",
+  "code_question": "E_2",
+  "question_fr": "Do you have shortness of breath?",
+  "question_en": "Do you have shortness of breath?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_3": {
+  "name": "E_3",
+  "code_question": "E_3",
+  "question_fr": "Do you have chest tightness?",
+  "question_en": "Do you have chest tightness?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_4": {
+  "name": "E_4",
+  "code_question": "E_4",
+  "question_fr": "Do you have heartburn?",
+  "question_en": "Do you have heartburn?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_5": {
+  "name": "E_5",
+  "code_question": "E_5",
+  "question_fr": "Do you have a sore throat?",
+  "question_en": "Do you have a sore throat?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_6": {
+  "name": "E_6",
+  "code_question": "E_6",
+  "question_fr": "Do you have a headache?",
+  "question_en": "Do you have a headache?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_7": {
+  "name": "E_7",
+  "code_question": "E_7",
+  "question_fr": "Is your skin much paler than usual?",
+  "question_en": "Is your skin much paler than usual?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_8": {
+  "name": "E_8",
+  "code_question": "E_8",
+  "question_fr": "Do you have a fever?",
+  "question_en": "Do you have a fever?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_9": {
+  "name": "E_9",
+  "code_question": "E_9",
+  "question_fr": "Do you constantly feel fatigued?",
+  "question_en": "Do you constantly feel fatigued?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_10": {
+  "name": "E_10",
+  "code_question": "E_10",
+  "question_fr": "Do you cough up coloured sputum?",
+  "question_en": "Do you cough up coloured sputum?",
+  "is_antecedent": false,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_11": {
+  "name": "E_11",
+  "code_question": "E_11",
+  "question_fr": "How intense is the pain?",
+  "question_en": "How intense is the pain?",
+  "is_antecedent": false,
+  "data_type": "C",
+  "default_value": 0,
+  "possible-values": [
+   "V_1",
+   "V_2",
+   "V_3"
+  ],
+  "value_meaning": {
+   "V_1": {
+    "en": "How intense is the pain? V_1",
+    "fr": "How intense is the pain? V_1"
+   },
+   "V_2": {
+    "en": "How intense is the pain? V_2",
+    "fr": "How intense is the pain? V_2"
+   },
+   "V_3": {
+    "en": "How intense is the pain? V_3",
+    "fr": "How intense is the pain? V_3"
+   }
+  }
+ },
+ "E_12": {
+  "name": "E_12",
+  "code_question": "E_12",
+  "question_fr": "Where is the pain located?",
+  "question_en": "Where is the pain located?",
+  "is_antecedent": false,
+  "data_type": "M",
+  "default_value": 0,
+  "possible-values": [
+   "V_4",
+   "V_5",
+   "V_6"
+  ],
+  "value_meaning": {
+   "V_4": {
+    "en": "Where is the pain located? V_4",
+    "fr": "Where is the pain located? V_4"
+   },
+   "V_5": {
+    "en": "Where is the pain located? V_5",
+    "fr": "Where is the pain located? V_5"
+   },
+   "V_6": {
+    "en": "Where is the pain located? V_6",
+    "fr": "Where is the pain located? V_6"
+   }
+  }
+ },
+ "E_13": {
+  "name": "E_13",
+  "code_question": "E_13",
+  "question_fr": "Do you smoke?",
+  "question_en": "Do you smoke?",
+  "is_antecedent": true,
+  "data_type": "B",
+  "default_value": 0
+ },
+ "E_14": {
+  "name": "E_14",
+  "code_question": "E_14",
+  "question_fr": "Is there a family history of this condition?",
+  "question_en": "Is there a family history of this condition?",
+  "is_antecedent": true,
+  "data_type": "B",
+  "default_value": 0
+ }
+}

@@ -1,0 +1,197 @@
+model,eps,kappa,n_per_disease,accuracy
+Arithmetic pool (Dirichlet prior),0.001,1.0,1,0.4425208333333333
+Arithmetic pool (Dirichlet prior),0.001,1.0,3,0.5079374999999999
+Arithmetic pool (Dirichlet prior),0.001,1.0,10,0.5800625
+Arithmetic pool (Dirichlet prior),0.001,1.0,30,0.6150833333333333
+Arithmetic pool (Dirichlet prior),0.001,3.0,1,0.47733333333333333
+Arithmetic pool (Dirichlet prior),0.001,3.0,3,0.5319583333333333
+Arithmetic pool (Dirichlet prior),0.001,3.0,10,0.5901666666666666
+Arithmetic pool (Dirichlet prior),0.001,3.0,30,0.6177291666666667
+Arithmetic pool (Dirichlet prior),0.001,10.0,1,0.47643749999999996
+Arithmetic pool (Dirichlet prior),0.001,10.0,3,0.5232708333333334
+Arithmetic pool (Dirichlet prior),0.001,10.0,10,0.5846666666666667
+Arithmetic pool (Dirichlet prior),0.001,10.0,30,0.6152708333333333
+Arithmetic pool (Dirichlet prior),0.001,30.0,1,0.4696666666666666
+Arithmetic pool (Dirichlet prior),0.001,30.0,3,0.5090208333333333
+Arithmetic pool (Dirichlet prior),0.001,30.0,10,0.562875
+Arithmetic pool (Dirichlet prior),0.001,30.0,30,0.6046875
+Arithmetic pool (Dirichlet prior),0.001,100.0,1,0.4608541666666667
+Arithmetic pool (Dirichlet prior),0.001,100.0,3,0.4961666666666667
+Arithmetic pool (Dirichlet prior),0.001,100.0,10,0.5394375
+Arithmetic pool (Dirichlet prior),0.001,100.0,30,0.5808125000000001
+Arithmetic pool (Dirichlet prior),0.01,1.0,1,0.425875
+Arithmetic pool (Dirichlet prior),0.01,1.0,3,0.4963125
+Arithmetic pool (Dirichlet prior),0.01,1.0,10,0.5778541666666667
+Arithmetic pool (Dirichlet prior),0.01,1.0,30,0.6150208333333333
+Arithmetic pool (Dirichlet prior),0.01,3.0,1,0.47610416666666666
+Arithmetic pool (Dirichlet prior),0.01,3.0,3,0.5285625
+Arithmetic pool (Dirichlet prior),0.01,3.0,10,0.5886250000000001
+Arithmetic pool (Dirichlet prior),0.01,3.0,30,0.6179166666666667
+Arithmetic pool (Dirichlet prior),0.01,10.0,1,0.47485416666666663
+Arithmetic pool (Dirichlet prior),0.01,10.0,3,0.5241875
+Arithmetic pool (Dirichlet prior),0.01,10.0,10,0.5862083333333333
+Arithmetic pool (Dirichlet prior),0.01,10.0,30,0.6171666666666666
+Arithmetic pool (Dirichlet prior),0.01,30.0,1,0.46349999999999997
+Arithmetic pool (Dirichlet prior),0.01,30.0,3,0.5041249999999999
+Arithmetic pool (Dirichlet prior),0.01,30.0,10,0.5633541666666667
+Arithmetic pool (Dirichlet prior),0.01,30.0,30,0.6074166666666667
+Arithmetic pool (Dirichlet prior),0.01,100.0,1,0.44889583333333327
+Arithmetic pool (Dirichlet prior),0.01,100.0,3,0.47735416666666663
+Arithmetic pool (Dirichlet prior),0.01,100.0,10,0.5299166666666666
+Arithmetic pool (Dirichlet prior),0.01,100.0,30,0.5777083333333334
+Arithmetic pool (Dirichlet prior),0.1,1.0,1,0.3360208333333333
+Arithmetic pool (Dirichlet prior),0.1,1.0,3,0.44797916666666665
+Arithmetic pool (Dirichlet prior),0.1,1.0,10,0.569625
+Arithmetic pool (Dirichlet prior),0.1,1.0,30,0.6142291666666667
+Arithmetic pool (Dirichlet prior),0.1,3.0,1,0.40893749999999995
+Arithmetic pool (Dirichlet prior),0.1,3.0,3,0.48287499999999994
+Arithmetic pool (Dirichlet prior),0.1,3.0,10,0.5750416666666667
+Arithmetic pool (Dirichlet prior),0.1,3.0,30,0.6159583333333334
+Arithmetic pool (Dirichlet prior),0.1,10.0,1,0.46366666666666667
+Arithmetic pool (Dirichlet prior),0.1,10.0,3,0.5131875
+Arithmetic pool (Dirichlet prior),0.1,10.0,10,0.5833541666666666
+Arithmetic pool (Dirichlet prior),0.1,10.0,30,0.6196458333333333
+Arithmetic pool (Dirichlet prior),0.1,30.0,1,0.45922916666666663
+Arithmetic pool (Dirichlet prior),0.1,30.0,3,0.5022083333333333
+Arithmetic pool (Dirichlet prior),0.1,30.0,10,0.5714791666666666
+Arithmetic pool (Dirichlet prior),0.1,30.0,30,0.6175625
+Arithmetic pool (Dirichlet prior),0.1,100.0,1,0.4415
+Arithmetic pool (Dirichlet prior),0.1,100.0,3,0.4706666666666667
+Arithmetic pool (Dirichlet prior),0.1,100.0,10,0.5296875
+Arithmetic pool (Dirichlet prior),0.1,100.0,30,0.5895416666666666
+Arithmetic pool (adaptive),0.001,1.0,1,0.47506249999999994
+Arithmetic pool (adaptive),0.001,1.0,3,0.5308958333333333
+Arithmetic pool (adaptive),0.001,1.0,10,0.5878125
+Arithmetic pool (adaptive),0.001,1.0,30,0.6157291666666667
+Arithmetic pool (adaptive),0.001,3.0,1,0.46812499999999996
+Arithmetic pool (adaptive),0.001,3.0,3,0.5173333333333334
+Arithmetic pool (adaptive),0.001,3.0,10,0.5888958333333333
+Arithmetic pool (adaptive),0.001,3.0,30,0.6168541666666666
+Arithmetic pool (adaptive),0.001,10.0,1,0.4593541666666666
+Arithmetic pool (adaptive),0.001,10.0,3,0.5025208333333333
+Arithmetic pool (adaptive),0.001,10.0,10,0.5694791666666668
+Arithmetic pool (adaptive),0.001,10.0,30,0.6133541666666666
+Arithmetic pool (adaptive),0.001,30.0,1,0.45135416666666667
+Arithmetic pool (adaptive),0.001,30.0,3,0.4918333333333333
+Arithmetic pool (adaptive),0.001,30.0,10,0.5482083333333334
+Arithmetic pool (adaptive),0.001,30.0,30,0.5983750000000001
+Arithmetic pool (adaptive),0.001,100.0,1,0.44016666666666665
+Arithmetic pool (adaptive),0.001,100.0,3,0.4738125
+Arithmetic pool (adaptive),0.001,100.0,10,0.5278333333333334
+Arithmetic pool (adaptive),0.001,100.0,30,0.5752291666666667
+Arithmetic pool (adaptive),0.01,1.0,1,0.4732083333333333
+Arithmetic pool (adaptive),0.01,1.0,3,0.5303541666666667
+Arithmetic pool (adaptive),0.01,1.0,10,0.5848541666666667
+Arithmetic pool (adaptive),0.01,1.0,30,0.6152916666666667
+Arithmetic pool (adaptive),0.01,3.0,1,0.460375
+Arithmetic pool (adaptive),0.01,3.0,3,0.5170208333333333
+Arithmetic pool (adaptive),0.01,3.0,10,0.589125
+Arithmetic pool (adaptive),0.01,3.0,30,0.6173541666666666
+Arithmetic pool (adaptive),0.01,10.0,1,0.4456875
+Arithmetic pool (adaptive),0.01,10.0,3,0.49387499999999995
+Arithmetic pool (adaptive),0.01,10.0,10,0.5703125
+Arithmetic pool (adaptive),0.01,10.0,30,0.6161666666666668
+Arithmetic pool (adaptive),0.01,30.0,1,0.43529166666666663
+Arithmetic pool (adaptive),0.01,30.0,3,0.46760416666666665
+Arithmetic pool (adaptive),0.01,30.0,10,0.5413541666666667
+Arithmetic pool (adaptive),0.01,30.0,30,0.6014999999999999
+Arithmetic pool (adaptive),0.01,100.0,1,0.4295625
+Arithmetic pool (adaptive),0.01,100.0,3,0.44472916666666656
+Arithmetic pool (adaptive),0.01,100.0,10,0.5030416666666666
+Arithmetic pool (adaptive),0.01,100.0,30,0.5653958333333333
+Arithmetic pool (adaptive),0.1,1.0,1,0.46414583333333337
+Arithmetic pool (adaptive),0.1,1.0,3,0.4999791666666667
+Arithmetic pool (adaptive),0.1,1.0,10,0.57325
+Arithmetic pool (adaptive),0.1,1.0,30,0.61475
+Arithmetic pool (adaptive),0.1,3.0,1,0.4560625
+Arithmetic pool (adaptive),0.1,3.0,3,0.5109166666666667
+Arithmetic pool (adaptive),0.1,3.0,10,0.5824166666666667
+Arithmetic pool (adaptive),0.1,3.0,30,0.6175833333333334
+Arithmetic pool (adaptive),0.1,10.0,1,0.4385416666666666
+Arithmetic pool (adaptive),0.1,10.0,3,0.4901041666666666
+Arithmetic pool (adaptive),0.1,10.0,10,0.5791666666666667
+Arithmetic pool (adaptive),0.1,10.0,30,0.6209583333333333
+Arithmetic pool (adaptive),0.1,30.0,1,0.42793749999999997
+Arithmetic pool (adaptive),0.1,30.0,3,0.45870833333333333
+Arithmetic pool (adaptive),0.1,30.0,10,0.54625
+Arithmetic pool (adaptive),0.1,30.0,30,0.6172708333333333
+Arithmetic pool (adaptive),0.1,100.0,1,0.42370833333333324
+Arithmetic pool (adaptive),0.1,100.0,3,0.43562499999999993
+Arithmetic pool (adaptive),0.1,100.0,10,0.4968125
+Arithmetic pool (adaptive),0.1,100.0,30,0.5770833333333333
+Data only (NB),,,1,0.23743749999999997
+Data only (NB),,,3,0.4159583333333333
+Data only (NB),,,10,0.5658749999999999
+Data only (NB),,,30,0.6129375
+Geometric pool (adaptive),0.001,1.0,1,0.4414375
+Geometric pool (adaptive),0.001,1.0,3,0.48639583333333325
+Geometric pool (adaptive),0.001,1.0,10,0.5747708333333333
+Geometric pool (adaptive),0.001,1.0,30,0.6143541666666666
+Geometric pool (adaptive),0.001,3.0,1,0.4340624999999999
+Geometric pool (adaptive),0.001,3.0,3,0.46414583333333337
+Geometric pool (adaptive),0.001,3.0,10,0.55325
+Geometric pool (adaptive),0.001,3.0,30,0.608375
+Geometric pool (adaptive),0.001,10.0,1,0.42922916666666666
+Geometric pool (adaptive),0.001,10.0,3,0.4423541666666666
+Geometric pool (adaptive),0.001,10.0,10,0.5005
+Geometric pool (adaptive),0.001,10.0,30,0.5763541666666667
+Geometric pool (adaptive),0.001,30.0,1,0.42789583333333325
+Geometric pool (adaptive),0.001,30.0,3,0.43289583333333337
+Geometric pool (adaptive),0.001,30.0,10,0.46262499999999995
+Geometric pool (adaptive),0.001,30.0,30,0.5215
+Geometric pool (adaptive),0.001,100.0,1,0.42735416666666665
+Geometric pool (adaptive),0.001,100.0,3,0.42870833333333336
+Geometric pool (adaptive),0.001,100.0,10,0.4409166666666667
+Geometric pool (adaptive),0.001,100.0,30,0.47022916666666664
+Geometric pool (adaptive),0.01,1.0,1,0.44308333333333333
+Geometric pool (adaptive),0.01,1.0,3,0.48564583333333333
+Geometric pool (adaptive),0.01,1.0,10,0.5753125
+Geometric pool (adaptive),0.01,1.0,30,0.614625
+Geometric pool (adaptive),0.01,3.0,1,0.4381875
+Geometric pool (adaptive),0.01,3.0,3,0.47595833333333337
+Geometric pool (adaptive),0.01,3.0,10,0.5645833333333333
+Geometric pool (adaptive),0.01,3.0,30,0.6120833333333333
+Geometric pool (adaptive),0.01,10.0,1,0.4305625
+Geometric pool (adaptive),0.01,10.0,3,0.4492291666666667
+Geometric pool (adaptive),0.01,10.0,10,0.5213541666666666
+Geometric pool (adaptive),0.01,10.0,30,0.5916666666666667
+Geometric pool (adaptive),0.01,30.0,1,0.42752083333333335
+Geometric pool (adaptive),0.01,30.0,3,0.43485416666666665
+Geometric pool (adaptive),0.01,30.0,10,0.47452083333333334
+Geometric pool (adaptive),0.01,30.0,30,0.5443958333333334
+Geometric pool (adaptive),0.01,100.0,1,0.4262916666666666
+Geometric pool (adaptive),0.01,100.0,3,0.4292916666666667
+Geometric pool (adaptive),0.01,100.0,10,0.44506249999999997
+Geometric pool (adaptive),0.01,100.0,30,0.48406249999999995
+Geometric pool (adaptive),0.1,1.0,1,0.42362500000000003
+Geometric pool (adaptive),0.1,1.0,3,0.4692083333333333
+Geometric pool (adaptive),0.1,1.0,10,0.571
+Geometric pool (adaptive),0.1,1.0,30,0.614
+Geometric pool (adaptive),0.1,3.0,1,0.4336041666666667
+Geometric pool (adaptive),0.1,3.0,3,0.47883333333333333
+Geometric pool (adaptive),0.1,3.0,10,0.572625
+Geometric pool (adaptive),0.1,3.0,30,0.6136874999999999
+Geometric pool (adaptive),0.1,10.0,1,0.42818749999999994
+Geometric pool (adaptive),0.1,10.0,3,0.45939583333333334
+Geometric pool (adaptive),0.1,10.0,10,0.5455
+Geometric pool (adaptive),0.1,10.0,30,0.6075416666666666
+Geometric pool (adaptive),0.1,30.0,1,0.42400000000000004
+Geometric pool (adaptive),0.1,30.0,3,0.4377083333333333
+Geometric pool (adaptive),0.1,30.0,10,0.5032291666666666
+Geometric pool (adaptive),0.1,30.0,30,0.5788958333333334
+Geometric pool (adaptive),0.1,100.0,1,0.4221875
+Geometric pool (adaptive),0.1,100.0,3,0.42722916666666666
+Geometric pool (adaptive),0.1,100.0,10,0.45810416666666665
+Geometric pool (adaptive),0.1,100.0,30,0.522
+Knowledge only,0.001,,1,0.4272708333333333
+Knowledge only,0.001,,3,0.4272708333333333
+Knowledge only,0.001,,10,0.4272708333333333
+Knowledge only,0.001,,30,0.4272708333333333
+Knowledge only,0.01,,1,0.4259166666666666
+Knowledge only,0.01,,3,0.4259166666666666
+Knowledge only,0.01,,10,0.4259166666666666
+Knowledge only,0.01,,30,0.4259166666666666
+Knowledge only,0.1,,1,0.4212916666666667
+Knowledge only,0.1,,3,0.4212916666666667
+Knowledge only,0.1,,10,0.4212916666666667
+Knowledge only,0.1,,30,0.4212916666666667

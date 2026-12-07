@@ -1,0 +1,16 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Model & $n=1$ & $n=3$ & $n=10$ & $n=100$ \\
+\midrule
+Rule lookup & $0.416 \pm 0.009$$^{\dagger}$ & $0.416 \pm 0.009$$^{\dagger}$ & $0.416 \pm 0.009$$^{\dagger}$ & $0.416 \pm 0.009$$^{\dagger}$ \\
+Knowledge only & $0.422 \pm 0.010$$^{\dagger}$ & $0.422 \pm 0.010$$^{\dagger}$ & $0.422 \pm 0.010$$^{\dagger}$ & $0.422 \pm 0.010$$^{\dagger}$ \\
+Data only (Naive Bayes) & $0.248 \pm 0.023$$^{\dagger}$ & $0.425 \pm 0.015$$^{\dagger}$ & $0.571 \pm 0.009$$^{\dagger}$ & $0.638 \pm 0.005$$^{\dagger}$ \\
+Complement NB & $0.288 \pm 0.030$$^{\dagger}$ & $0.426 \pm 0.031$$^{\dagger}$ & $0.515 \pm 0.009$$^{\dagger}$ & $0.561 \pm 0.006$$^{\dagger}$ \\
+Logistic regression & $0.252 \pm 0.028$$^{\dagger}$ & $0.422 \pm 0.016$$^{\dagger}$ & $0.570 \pm 0.007$$^{\dagger}$ & $\mathbf{0.654 \pm 0.005}$$^{\dagger}$ \\
+Gradient boosting & $0.214 \pm 0.035$$^{\dagger}$ & $0.288 \pm 0.019$$^{\dagger}$ & $0.440 \pm 0.008$$^{\dagger}$ & $0.615 \pm 0.006$$^{\dagger}$ \\
+\midrule
+Geometric pool ($\lambda$ = 0.5) & $0.439 \pm 0.008$$^{\dagger}$ & $0.476 \pm 0.005$$^{\dagger}$ & $0.521 \pm 0.005$$^{\dagger}$ & $0.563 \pm 0.005$$^{\dagger}$ \\
+Geometric pool (adaptive) & $0.428 \pm 0.009$$^{\dagger}$ & $0.447 \pm 0.007$$^{\dagger}$ & $0.521 \pm 0.005$$^{\dagger}$ & $0.635 \pm 0.005$$^{\dagger}$ \\
+Arithmetic pool (adaptive) & $\mathbf{0.476 \pm 0.011}$ & $\mathbf{0.528 \pm 0.007}$ & $\mathbf{0.592 \pm 0.005}$ & $0.640 \pm 0.004$ \\
+\bottomrule
+\end{tabular*}

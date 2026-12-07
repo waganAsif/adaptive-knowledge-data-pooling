@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Sample-size-adaptive fusion of expert knowledge and scarce patient data for symptom-based diagnosis: code and data"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/waganAsif/adaptive-knowledge-data-pooling"
+authors:
+  - family-names: "Wagan"
+    given-names: "Asif Ali"
+    affiliation: "Department of Computer Systems Engineering, Mehran University of Engineering & Technology, Jamshoro, Pakistan"
+keywords:
+  - clinical decision support
+  - Naive Bayes
+  - knowledge-informed machine learning
+  - opinion pooling
+  - calibration

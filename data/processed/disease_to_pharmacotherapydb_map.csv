@@ -1,0 +1,50 @@
+disease,icd10,doid,pharmacotherapydb_doids,pharmacotherapydb_diseases,note
+Acute COPD exacerbation / infection,j44.1,DOID:3083,DOID:3083,chronic obstructive pulmonary disease,matched on the ICD-10 stem J44
+Acute dystonic reactions,G24.02,,,,no catalogued disease corresponds to this pathology
+Acute laryngitis,J04.0,,,,no catalogued disease corresponds to this pathology
+Acute otitis media,H66.90,,,,no catalogued disease corresponds to this pathology
+Acute pulmonary edema,J81.0,,,,no catalogued disease corresponds to this pathology
+Acute rhinosinusitis,j01,,,,no catalogued disease corresponds to this pathology
+Allergic sinusitis,J30,DOID:4481,DOID:4481,allergic rhinitis,"ICD-10 J30 is allergic rhinitis; matched by name to the catalogue term, whose DO entry carries no ICD-10 cross-reference"
+Anaphylaxis,T78.0,,,,no catalogued disease corresponds to this pathology
+Anemia,D64.9,DOID:2355,DOID:2355,anemia,exact ICD-10 match
+Atrial fibrillation,I48.91,,,,no catalogued disease corresponds to this pathology
+Boerhaave,K22.3,,,,"ICD-10 K22.3 is perforation of the oesophagus, not Barrett's oesophagus; the cross-reference match is spurious"
+Bronchiectasis,J47,,,,no catalogued disease corresponds to this pathology
+Bronchiolitis,j21,,,,no catalogued disease corresponds to this pathology
+Bronchitis,j40,,,,no catalogued disease corresponds to this pathology
+Bronchospasm / acute asthma exacerbation,J45,DOID:2841,DOID:2841,asthma,exact ICD-10 match
+Chagas,B57,,,,no catalogued disease corresponds to this pathology
+Chronic rhinosinusitis,j32,,,,no catalogued disease corresponds to this pathology
+Cluster headache,g44.009,,,,no catalogued disease corresponds to this pathology
+Croup,J05.0,,,,no catalogued disease corresponds to this pathology
+Ebola,a98.4,,,,no catalogued disease corresponds to this pathology
+Epiglottitis,J05.1,,,,no catalogued disease corresponds to this pathology
+GERD,K21,,,,no catalogued disease corresponds to this pathology
+Guillain-Barré syndrome,G61.0,,,,no catalogued disease corresponds to this pathology
+HIV (initial infection),B20,DOID:635,DOID:635,acquired immunodeficiency syndrome,exact ICD-10 match
+Influenza,j11.1,,,,no catalogued disease corresponds to this pathology
+Inguinal hernia,K40,,,,no catalogued disease corresponds to this pathology
+Larygospasm,J38.5,,,,no catalogued disease corresponds to this pathology
+Localized edema,R60.0,,,,no catalogued disease corresponds to this pathology
+Myasthenia gravis,G70.0,,,,no catalogued disease corresponds to this pathology
+Myocarditis,I51.4,,,,no catalogued disease corresponds to this pathology
+PSVT,I47.1,,,,no catalogued disease corresponds to this pathology
+Pancreatic neoplasm,c25,DOID:1793,DOID:1793,pancreatic cancer,matched on the ICD-10 stem C25
+Panic attack,f41,DOID:594,DOID:594,panic disorder,matched on the ICD-10 stem F41
+Pericarditis,I30,,,,no catalogued disease corresponds to this pathology
+Pneumonia,"j17, j18",,,,no catalogued disease corresponds to this pathology
+Possible NSTEMI / STEMI,I21,,,,no catalogued disease corresponds to this pathology
+Pulmonary embolism,i26,,,,no catalogued disease corresponds to this pathology
+Pulmonary neoplasm,c34,DOID:1324,DOID:1324,lung cancer,matched on the ICD-10 stem C34
+SLE,M32,DOID:9074,DOID:9074,systemic lupus erythematosus,matched on the ICD-10 stem M32
+Sarcoidosis,d86,,,,no catalogued disease corresponds to this pathology
+Scombroid food poisoning,T61.1,,,,no catalogued disease corresponds to this pathology
+Spontaneous pneumothorax,J93,,,,no catalogued disease corresponds to this pathology
+Spontaneous rib fracture,S22.9,,,,no catalogued disease corresponds to this pathology
+Stable angina,I20.9,DOID:3393,DOID:3393,coronary artery disease,matched on the ICD-10 stem I20
+Tuberculosis,a15,,,,no catalogued disease corresponds to this pathology
+URTI,j06.9,,,,no catalogued disease corresponds to this pathology
+Unstable angina,I20.0,DOID:3393,DOID:3393,coronary artery disease,matched on the ICD-10 stem I20
+Viral pharyngitis,J02.9,,,,no catalogued disease corresponds to this pathology
+Whooping cough,A37,,,,no catalogued disease corresponds to this pathology

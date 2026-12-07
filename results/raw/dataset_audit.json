@@ -1,0 +1,28 @@
+{
+  "records": 197923,
+  "diseases": 48,
+  "symptoms": 96,
+  "unique_patterns": 6964,
+  "patterns_shared_by_two_diseases": 126,
+  "records_per_disease_min": 40,
+  "records_per_disease_median": 3976,
+  "records_per_disease_max": 12736,
+  "profile_size_min": 3,
+  "profile_size_mean": 6.770833333333333,
+  "profile_size_max": 14,
+  "associations": 325,
+  "frequency_min": 0.0030816640986132513,
+  "frequency_median": 0.6647244476814761,
+  "frequency_max": 1.0,
+  "frequency_below_0.3": 5,
+  "records_file": "ddxplus_train.csv.gz",
+  "excluded_single_symptom_pathologies": [
+    "Larygospasm"
+  ],
+  "pdb_pairs": 1388,
+  "pdb_diseases": 97,
+  "pdb_drugs": 601,
+  "pdb_mapped_diseases": 10,
+  "pdb_mapped_pairs": 231,
+  "pdb_mapped_drugs": 158
+}

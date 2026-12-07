@@ -1,0 +1,16 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+ & & & \multicolumn{3}{c}{Accuracy by training frequency} & \\ \cmidrule(lr){4-6}
+Model & Accuracy & Macro-F1 & Rare & Mid & Common & NLL \\
+\midrule
+Rule lookup & 0.423 & 0.430 & 0.433 & 0.395 & 0.442 & -- \\
+Knowledge only & 0.425 & 0.435 & 0.435 & 0.399 & 0.430 & 2.300 \\
+Data only (Naive Bayes) & 0.327 & 0.287 & 0.178 & \textbf{0.583} & 0.809 & 2.824 \\
+Complement NB & 0.301 & 0.256 & 0.178 & 0.475 & \textbf{0.856} & 3.111 \\
+Logistic regression & 0.368 & 0.352 & 0.256 & 0.564 & 0.706 & 2.624 \\
+Gradient boosting & 0.277 & 0.259 & 0.173 & 0.433 & 0.703 & 3.072 \\
+Geometric pool ($\lambda$ = 0.5) & 0.469 & 0.471 & 0.440 & 0.506 & 0.623 & 2.065 \\
+Geometric pool (adaptive) & 0.454 & 0.459 & 0.427 & 0.471 & 0.667 & 2.195 \\
+Arithmetic pool (adaptive) & \textbf{0.519} & \textbf{0.518} & \textbf{0.474} & 0.581 & 0.729 & \textbf{1.881} \\
+\bottomrule
+\end{tabular*}

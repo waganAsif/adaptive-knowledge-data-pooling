@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# the source files are downloaded by scripts/fetch_data.py and are not kept here
+data/raw/*
+!data/raw/README.md
+!data/raw/CHECKSUMS.sha256
+data/reference/disease_to_doid.candidates.csv

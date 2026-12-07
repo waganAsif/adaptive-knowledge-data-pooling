@@ -1,0 +1,103 @@
+{
+ "Bronchospasm / acute asthma exacerbation": {
+  "condition_name": "Bronchospasm / acute asthma exacerbation",
+  "cond-name-fr": "Bronchospasm / acute asthma exacerbation",
+  "cond-name-eng": "Bronchospasm / acute asthma exacerbation",
+  "icd10-id": "J45",
+  "severity": 3,
+  "symptoms": {
+   "E_1": {},
+   "E_2": {},
+   "E_3": {},
+   "E_10": {},
+   "E_11": {},
+   "E_12": {}
+  },
+  "antecedents": {
+   "E_13": {}
+  }
+ },
+ "Acute COPD exacerbation / infection": {
+  "condition_name": "Acute COPD exacerbation / infection",
+  "cond-name-fr": "Acute COPD exacerbation / infection",
+  "cond-name-eng": "Acute COPD exacerbation / infection",
+  "icd10-id": "j44.1",
+  "severity": 3,
+  "symptoms": {
+   "E_1": {},
+   "E_2": {},
+   "E_10": {},
+   "E_11": {}
+  },
+  "antecedents": {
+   "E_13": {}
+  }
+ },
+ "Anemia": {
+  "condition_name": "Anemia",
+  "cond-name-fr": "Anemia",
+  "cond-name-eng": "Anemia",
+  "icd10-id": "D64.9",
+  "severity": 3,
+  "symptoms": {
+   "E_7": {},
+   "E_9": {},
+   "E_2": {},
+   "E_11": {}
+  },
+  "antecedents": {
+   "E_14": {}
+  }
+ },
+ "GERD": {
+  "condition_name": "GERD",
+  "cond-name-fr": "GERD",
+  "cond-name-eng": "GERD",
+  "icd10-id": "K21",
+  "severity": 3,
+  "symptoms": {
+   "E_4": {},
+   "E_3": {},
+   "E_1": {},
+   "E_5": {},
+   "E_11": {},
+   "E_12": {}
+  },
+  "antecedents": {
+   "E_13": {}
+  }
+ },
+ "Pneumonia": {
+  "condition_name": "Pneumonia",
+  "cond-name-fr": "Pneumonia",
+  "cond-name-eng": "Pneumonia",
+  "icd10-id": "j17, j18",
+  "severity": 3,
+  "symptoms": {
+   "E_1": {},
+   "E_8": {},
+   "E_2": {},
+   "E_10": {},
+   "E_3": {},
+   "E_11": {},
+   "E_12": {}
+  },
+  "antecedents": {}
+ },
+ "Pericarditis": {
+  "condition_name": "Pericarditis",
+  "cond-name-fr": "Pericarditis",
+  "cond-name-eng": "Pericarditis",
+  "icd10-id": "I30",
+  "severity": 3,
+  "symptoms": {
+   "E_3": {},
+   "E_2": {},
+   "E_8": {},
+   "E_6": {},
+   "E_11": {},
+   "E_12": {}
+  },
+  "antecedents": {}
+ }
+}

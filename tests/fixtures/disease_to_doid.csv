@@ -1,0 +1,7 @@
+condition,icd10,doid,note
+Acute COPD exacerbation / infection,j44.1,DOID:3083,fixture
+Anemia,D64.9,DOID:2355,fixture
+Bronchospasm / acute asthma exacerbation,J45,DOID:2841,fixture
+GERD,K21,,"fixture, unmatched"
+Pericarditis,I30,,"fixture, unmatched"
+Pneumonia,"j17, j18",,"fixture, unmatched"

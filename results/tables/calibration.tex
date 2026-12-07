@@ -1,0 +1,16 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{$n=3$ cases per disease} & \multicolumn{3}{c}{$n=50$ cases per disease} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & ECE raw $\to$ scaled & NLL & Brier & ECE raw $\to$ scaled & NLL & Brier \\
+\midrule
+Knowledge only & 0.174 $\to$ 0.041 & 2.310 & 0.732 & 0.174 $\to$ 0.041 & 2.310 & 0.732 \\
+Data only (Naive Bayes) & 0.206 $\to$ 0.034 & 2.286 & 0.723 & 0.080 $\to$ 0.030 & 1.392 & 0.483 \\
+Complement NB & 0.368 $\to$ 0.176 & 2.556 & 0.782 & 0.487 $\to$ 0.220 & 2.149 & 0.681 \\
+Logistic regression & 0.291 $\to$ 0.026 & 2.262 & 0.726 & 0.106 $\to$ 0.018 & 1.300 & 0.465 \\
+Gradient boosting & 0.340 $\to$ 0.066 & 2.972 & 0.871 & 0.114 $\to$ 0.030 & 1.563 & 0.546 \\
+Geometric pool ($\lambda$ = 0.5) & 0.040 $\to$ 0.035 & 2.046 & 0.674 & 0.027 $\to$ 0.027 & 1.683 & 0.578 \\
+Geometric pool (adaptive) & 0.090 $\to$ 0.040 & 2.201 & 0.709 & 0.064 $\to$ 0.025 & 1.399 & 0.490 \\
+Arithmetic pool (adaptive) & 0.084 $\to$ 0.032 & 1.817 & 0.607 & 0.071 $\to$ 0.028 & 1.364 & 0.477 \\
+\bottomrule
+\end{tabular*}

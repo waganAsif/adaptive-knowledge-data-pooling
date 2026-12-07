@@ -1,0 +1,232 @@
+disease,drug,drugbank_id,utility,categories,catalogue_diseases,n_resources
+Acute COPD exacerbation / infection,Aminophylline,DB01223,1.0,DM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Arformoterol,DB01274,1.0,DM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Formoterol,DB00983,1.0,DM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Montelukast,DB00471,1.0,DM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Prednisolone,DB00860,1.0,DM,chronic obstructive pulmonary disease,2
+Acute COPD exacerbation / infection,Prednisone,DB00635,1.0,DM,chronic obstructive pulmonary disease,2
+Acute COPD exacerbation / infection,Roflumilast,DB01656,1.0,DM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Salbutamol,DB01001,1.0,DM,chronic obstructive pulmonary disease,2
+Acute COPD exacerbation / infection,Tiotropium,DB01409,1.0,DM,chronic obstructive pulmonary disease,3
+Acute COPD exacerbation / infection,Acetylcysteine,DB06151,0.5,SYM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Ciprofloxacin,DB00537,0.5,SYM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Doxycycline,DB00254,0.5,SYM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Levofloxacin,DB01137,0.5,SYM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Moxifloxacin,DB00218,0.5,SYM,chronic obstructive pulmonary disease,1
+Acute COPD exacerbation / infection,Ofloxacin,DB01165,0.5,SYM,chronic obstructive pulmonary disease,1
+Allergic sinusitis,Betamethasone,DB00443,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Cetirizine,DB00341,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Cyproheptadine,DB00434,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Desloratadine,DB00967,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Dexamethasone,DB01234,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Dimenhydrinate,DB00985,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Diphenhydramine,DB01075,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Flunisolide,DB00180,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Hydrocortisone,DB00741,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Loratadine,DB00455,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Methylprednisolone,DB00959,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Montelukast,DB00471,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Olopatadine,DB00768,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Prednisolone,DB00860,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Triamcinolone,DB00620,1.0,DM,allergic rhinitis,1
+Allergic sinusitis,Ephedrine,DB01364,0.5,SYM,allergic rhinitis,1
+Allergic sinusitis,Epinephrine,DB00668,0.5,SYM,allergic rhinitis,1
+Allergic sinusitis,Oxymetazoline,DB00935,0.5,SYM,allergic rhinitis,1
+Allergic sinusitis,Pseudoephedrine,DB00852,0.5,SYM,allergic rhinitis,1
+Allergic sinusitis,Salbutamol,DB01001,0.5,SYM,allergic rhinitis,1
+Bronchospasm / acute asthma exacerbation,Aminophylline,DB01223,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Arformoterol,DB01274,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Beclomethasone,DB00394,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Betamethasone,DB00443,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Budesonide,DB01222,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Ciclesonide,DB01410,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Cromoglicic acid,DB01003,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Dexamethasone,DB01234,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Dyphylline,DB00651,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Flunisolide,DB00180,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Fluticasone Propionate,DB00588,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Fluticasone furoate,DB08906,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Formoterol,DB00983,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Hydrocortisone,DB00741,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Indacaterol,DB05039,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Ipratropium bromide,DB00332,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Isoetarine,DB00221,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Isoprenaline,DB01064,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Ketotifen,DB00920,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Loratadine,DB00455,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Methylprednisolone,DB00959,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Mometasone,DB00764,1.0,DM,asthma,4
+Bronchospasm / acute asthma exacerbation,Montelukast,DB00471,1.0,DM,asthma,4
+Bronchospasm / acute asthma exacerbation,Nedocromil,DB00716,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Orciprenaline,DB00816,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Pirbuterol,DB01291,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Prednisolone,DB00860,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Prednisone,DB00635,1.0,DM,asthma,4
+Bronchospasm / acute asthma exacerbation,Salbutamol,DB01001,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,Salmeterol,DB00938,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Terbutaline,DB00871,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Theophylline,DB00277,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Tiotropium,DB01409,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Triamcinolone,DB00620,1.0,DM,asthma,3
+Bronchospasm / acute asthma exacerbation,WF10,DB05389,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Zafirlukast,DB00549,1.0,DM,asthma,2
+Bronchospasm / acute asthma exacerbation,Zileuton,DB00744,1.0,DM,asthma,1
+Bronchospasm / acute asthma exacerbation,Ephedrine,DB01364,0.5,SYM,asthma,2
+Bronchospasm / acute asthma exacerbation,Epinephrine,DB00668,0.5,SYM,asthma,4
+Bronchospasm / acute asthma exacerbation,Pseudoephedrine,DB00852,0.5,SYM,asthma,2
+HIV (initial infection),Abacavir,DB01048,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Amprenavir,DB00701,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Delavirdine,DB00705,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Didanosine,DB00900,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Efavirenz,DB00625,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Indinavir,DB00224,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Lamivudine,DB00709,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Lopinavir,DB01601,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Nelfinavir,DB00220,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Nevirapine,DB00238,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Ritonavir,DB00503,1.0,DM,acquired immunodeficiency syndrome,2
+HIV (initial infection),Saquinavir,DB01232,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Stavudine,DB00649,1.0,DM,acquired immunodeficiency syndrome,1
+HIV (initial infection),Zidovudine,DB00495,1.0,DM,acquired immunodeficiency syndrome,1
+Pancreatic neoplasm,Dacarbazine,DB00851,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Docetaxel,DB01248,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Doxorubicin,DB00997,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Epirubicin,DB00445,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Erlotinib,DB00530,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Fluorouracil,DB00544,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Gemcitabine,DB00441,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Irinotecan,DB00762,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Sunitinib,DB01268,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Tamoxifen,DB00675,1.0,DM,pancreatic cancer,1
+Pancreatic neoplasm,Octreotide,DB00104,0.5,SYM,pancreatic cancer,1
+Panic attack,Alprazolam,DB00404,0.5,SYM,panic disorder,3
+Panic attack,Bupropion,DB01156,0.5,SYM,panic disorder,1
+Panic attack,Buspirone,DB00490,0.5,SYM,panic disorder,1
+Panic attack,Citalopram,DB00215,0.5,SYM,panic disorder,1
+Panic attack,Clomipramine,DB01242,0.5,SYM,panic disorder,2
+Panic attack,Clonazepam,DB01068,0.5,SYM,panic disorder,3
+Panic attack,Diazepam,DB00829,0.5,SYM,panic disorder,1
+Panic attack,Fluoxetine,DB00472,0.5,SYM,panic disorder,1
+Panic attack,Fluvoxamine,DB00176,0.5,SYM,panic disorder,2
+Panic attack,Imipramine,DB00458,0.5,SYM,panic disorder,2
+Panic attack,Isocarboxazid,DB01247,0.5,SYM,panic disorder,1
+Panic attack,Lorazepam,DB00186,0.5,SYM,panic disorder,1
+Panic attack,Maprotiline,DB00934,0.5,SYM,panic disorder,1
+Panic attack,Nortriptyline,DB00540,0.5,SYM,panic disorder,2
+Panic attack,Olanzapine,DB00334,0.5,SYM,panic disorder,1
+Panic attack,Paroxetine,DB00715,0.5,SYM,panic disorder,3
+Panic attack,Sertraline,DB01104,0.5,SYM,panic disorder,3
+Panic attack,Venlafaxine,DB00285,0.5,SYM,panic disorder,1
+Pulmonary neoplasm,Cisplatin,DB00515,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Crizotinib,DB08865,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Docetaxel,DB01248,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Doxorubicin,DB00997,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Erlotinib,DB00530,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Etoposide,DB00773,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Gefitinib,DB00317,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Gemcitabine,DB00441,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Irinotecan,DB00762,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Methotrexate,DB00563,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Paclitaxel,DB01229,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Pemetrexed,DB00642,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Teniposide,DB00444,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Topotecan,DB01030,1.0,DM,lung cancer,2
+Pulmonary neoplasm,Vinblastine,DB00570,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Vinorelbine,DB00361,1.0,DM,lung cancer,1
+Pulmonary neoplasm,Fentanyl,DB00813,0.5,SYM,lung cancer,1
+SLE,Azathioprine,DB00993,1.0,DM,systemic lupus erythematosus,3
+SLE,Betamethasone,DB00443,1.0,DM,systemic lupus erythematosus,1
+SLE,Cyclosporine,DB00091,1.0,DM,systemic lupus erythematosus,2
+SLE,Dapsone,DB00250,1.0,DM,systemic lupus erythematosus,1
+SLE,Dexamethasone,DB01234,1.0,DM,systemic lupus erythematosus,2
+SLE,Hydrocortisone,DB00741,1.0,DM,systemic lupus erythematosus,1
+SLE,Leflunomide,DB01097,1.0,DM,systemic lupus erythematosus,1
+SLE,Methotrexate,DB00563,1.0,DM,systemic lupus erythematosus,1
+SLE,Methylprednisolone,DB00959,1.0,DM,systemic lupus erythematosus,3
+SLE,Mycophenolate mofetil,DB00688,1.0,DM,systemic lupus erythematosus,1
+SLE,Prednisolone,DB00860,1.0,DM,systemic lupus erythematosus,2
+SLE,Prednisone,DB00635,1.0,DM,systemic lupus erythematosus,4
+SLE,Triamcinolone,DB00620,1.0,DM,systemic lupus erythematosus,3
+SLE,Acetylsalicylic acid,DB00945,0.5,SYM,systemic lupus erythematosus,2
+SLE,Amitriptyline,DB00321,0.5,SYM,systemic lupus erythematosus,1
+SLE,Celecoxib,DB00482,0.5,SYM,systemic lupus erythematosus,1
+SLE,Gabapentin,DB00996,0.5,SYM,systemic lupus erythematosus,1
+SLE,Meloxicam,DB00814,0.5,SYM,systemic lupus erythematosus,1
+SLE,Naproxen,DB00788,0.5,SYM,systemic lupus erythematosus,1
+SLE,Pregabalin,DB00230,0.5,SYM,systemic lupus erythematosus,1
+Stable angina,Acetylsalicylic acid,DB00945,1.0,DM,coronary artery disease,2
+Stable angina,Atorvastatin,DB01076,1.0,DM,coronary artery disease,3
+Stable angina,Captopril,DB01197,1.0,DM,coronary artery disease,2
+Stable angina,Clopidogrel,DB00758,1.0,DM,coronary artery disease,3
+Stable angina,Enalapril,DB00584,1.0,DM,coronary artery disease,1
+Stable angina,Eplerenone,DB00700,1.0,DM,coronary artery disease,3
+Stable angina,Ezetimibe,DB00973,1.0,DM,coronary artery disease,1
+Stable angina,Fenofibrate,DB01039,1.0,DM,coronary artery disease,1
+Stable angina,Furosemide,DB00695,1.0,DM,coronary artery disease,1
+Stable angina,Gemfibrozil,DB01241,1.0,DM,coronary artery disease,1
+Stable angina,Lisinopril,DB00722,1.0,DM,coronary artery disease,4
+Stable angina,Losartan,DB00678,1.0,DM,coronary artery disease,1
+Stable angina,Lovastatin,DB00227,1.0,DM,coronary artery disease,3
+Stable angina,Niacin,DB00627,1.0,DM,coronary artery disease,3
+Stable angina,Olmesartan,DB00275,1.0,DM,coronary artery disease,1
+Stable angina,Penbutolol,DB01359,1.0,DM,coronary artery disease,1
+Stable angina,Perindopril,DB00790,1.0,DM,coronary artery disease,2
+Stable angina,Pitavastatin,DB08860,1.0,DM,coronary artery disease,1
+Stable angina,Pravastatin,DB00175,1.0,DM,coronary artery disease,3
+Stable angina,Ramipril,DB00178,1.0,DM,coronary artery disease,3
+Stable angina,Rosuvastatin,DB01098,1.0,DM,coronary artery disease,3
+Stable angina,Simvastatin,DB00641,1.0,DM,coronary artery disease,3
+Stable angina,Telmisartan,DB00966,1.0,DM,coronary artery disease,1
+Stable angina,Ticagrelor,DB08816,1.0,DM,coronary artery disease,1
+Stable angina,Timolol,DB00373,1.0,DM,coronary artery disease,1
+Stable angina,Tirofiban,DB00775,1.0,DM,coronary artery disease,2
+Stable angina,Trandolapril,DB00519,1.0,DM,coronary artery disease,1
+Stable angina,Valsartan,DB00177,1.0,DM,coronary artery disease,3
+Stable angina,Amlodipine,DB00381,0.5,SYM,coronary artery disease,1
+Stable angina,Digoxin,DB00390,0.5,SYM,coronary artery disease,1
+Stable angina,Diltiazem,DB00343,0.5,SYM,coronary artery disease,2
+Stable angina,Dipyridamole,DB00975,0.5,SYM,coronary artery disease,2
+Stable angina,Isosorbide Dinitrate,DB00883,0.5,SYM,coronary artery disease,3
+Stable angina,Isosorbide Mononitrate,DB01020,0.5,SYM,coronary artery disease,2
+Stable angina,Lidocaine,DB00281,0.5,SYM,coronary artery disease,2
+Stable angina,Morphine,DB00295,0.5,SYM,coronary artery disease,2
+Stable angina,Nifedipine,DB01115,0.5,SYM,coronary artery disease,2
+Stable angina,Nitroglycerin,DB00727,0.5,SYM,coronary artery disease,3
+Unstable angina,Acetylsalicylic acid,DB00945,1.0,DM,coronary artery disease,2
+Unstable angina,Atorvastatin,DB01076,1.0,DM,coronary artery disease,3
+Unstable angina,Captopril,DB01197,1.0,DM,coronary artery disease,2
+Unstable angina,Clopidogrel,DB00758,1.0,DM,coronary artery disease,3
+Unstable angina,Enalapril,DB00584,1.0,DM,coronary artery disease,1
+Unstable angina,Eplerenone,DB00700,1.0,DM,coronary artery disease,3
+Unstable angina,Ezetimibe,DB00973,1.0,DM,coronary artery disease,1
+Unstable angina,Fenofibrate,DB01039,1.0,DM,coronary artery disease,1
+Unstable angina,Furosemide,DB00695,1.0,DM,coronary artery disease,1
+Unstable angina,Gemfibrozil,DB01241,1.0,DM,coronary artery disease,1
+Unstable angina,Lisinopril,DB00722,1.0,DM,coronary artery disease,4
+Unstable angina,Losartan,DB00678,1.0,DM,coronary artery disease,1
+Unstable angina,Lovastatin,DB00227,1.0,DM,coronary artery disease,3
+Unstable angina,Niacin,DB00627,1.0,DM,coronary artery disease,3
+Unstable angina,Olmesartan,DB00275,1.0,DM,coronary artery disease,1
+Unstable angina,Penbutolol,DB01359,1.0,DM,coronary artery disease,1
+Unstable angina,Perindopril,DB00790,1.0,DM,coronary artery disease,2
+Unstable angina,Pitavastatin,DB08860,1.0,DM,coronary artery disease,1
+Unstable angina,Pravastatin,DB00175,1.0,DM,coronary artery disease,3
+Unstable angina,Ramipril,DB00178,1.0,DM,coronary artery disease,3
+Unstable angina,Rosuvastatin,DB01098,1.0,DM,coronary artery disease,3
+Unstable angina,Simvastatin,DB00641,1.0,DM,coronary artery disease,3
+Unstable angina,Telmisartan,DB00966,1.0,DM,coronary artery disease,1
+Unstable angina,Ticagrelor,DB08816,1.0,DM,coronary artery disease,1
+Unstable angina,Timolol,DB00373,1.0,DM,coronary artery disease,1
+Unstable angina,Tirofiban,DB00775,1.0,DM,coronary artery disease,2
+Unstable angina,Trandolapril,DB00519,1.0,DM,coronary artery disease,1
+Unstable angina,Valsartan,DB00177,1.0,DM,coronary artery disease,3
+Unstable angina,Amlodipine,DB00381,0.5,SYM,coronary artery disease,1
+Unstable angina,Digoxin,DB00390,0.5,SYM,coronary artery disease,1
+Unstable angina,Diltiazem,DB00343,0.5,SYM,coronary artery disease,2
+Unstable angina,Dipyridamole,DB00975,0.5,SYM,coronary artery disease,2
+Unstable angina,Isosorbide Dinitrate,DB00883,0.5,SYM,coronary artery disease,3
+Unstable angina,Isosorbide Mononitrate,DB01020,0.5,SYM,coronary artery disease,2
+Unstable angina,Lidocaine,DB00281,0.5,SYM,coronary artery disease,2
+Unstable angina,Morphine,DB00295,0.5,SYM,coronary artery disease,2
+Unstable angina,Nifedipine,DB01115,0.5,SYM,coronary artery disease,2
+Unstable angina,Nitroglycerin,DB00727,0.5,SYM,coronary artery disease,3
