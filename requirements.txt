@@ -1,6 +1,9 @@
-numpy>=1.21
-pandas>=1.3
-scipy>=1.7
-scikit-learn>=1.0
-matplotlib>=3.5
+# pinned to the versions that produced the committed results in results/
+# scikit-learn does not guarantee identical numerical output across versions,
+# so the baselines are reproduced exactly only with the pinned version
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
 # optional: notebook>=6.4 to run notebooks/, pytest>=7 to run tests/

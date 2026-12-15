@@ -64,7 +64,7 @@ def load_sources(records_file: str, limit: int | None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true", help="2 repetitions instead of 10")
-    ap.add_argument("--records", default="release_train_patients.zip",
+    ap.add_argument("--records", default="ddxplus_train.csv.gz",
                     help="patient file in data/raw used to estimate P(symptom | disease)")
     ap.add_argument("--limit", type=int, default=None, help="read only the first n records")
     ap.add_argument("--steps", default="", help="comma-separated subset of experiments to run")

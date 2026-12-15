@@ -11,4 +11,10 @@ venv/
 data/raw/*
 !data/raw/README.md
 !data/raw/CHECKSUMS.sha256
+# the inputs behind the published results are kept here, see data/raw/README.md
+!data/raw/ddxplus_train.csv.gz
+!data/raw/release_conditions.json
+!data/raw/release_evidences.json
+!data/raw/pharmacotherapydb_v1.0_indications.tsv
+!data/raw/doid.obo
 data/reference/disease_to_doid.candidates.csv

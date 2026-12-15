@@ -275,6 +275,7 @@ def paired_tests(df, reference="Arithmetic pool (Dirichlet prior)", value="accur
         for other in piv.columns:
             if other == reference:
                 continue
-            diff, p = mt.paired_test(piv[reference], piv[other])
-            out.append({by: key, "other": other, "difference": diff, "p_value": p})
+            diff, w, n_pairs, p = mt.paired_test(piv[reference], piv[other])
+            out.append({by: key, "other": other, "difference": diff,
+                        "wilcoxon_W": w, "n_pairs": n_pairs, "p_value": p})
     return pd.DataFrame(out)

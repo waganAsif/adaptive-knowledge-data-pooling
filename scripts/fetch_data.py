@@ -1,16 +1,18 @@
-"""Download the three public sources into data/raw and record their checksums.
+"""Verify the input files in data/raw, downloading any that are missing.
 
     python scripts/fetch_data.py
 
-Nothing in data/raw is kept in version control. The SHA-256 of every file is
-written to data/raw/CHECKSUMS.sha256 on the first download and verified on
-every later run, so the exact bytes behind the published results are pinned.
+The five inputs behind the published results are kept in data/raw together with
+their SHA-256 digests in data/raw/CHECKSUMS.sha256, so a fresh clone can be run
+without downloading anything. This script recomputes every digest and reports
+any file that differs from the recorded one. Files that are absent are fetched
+again from the addresses below, except the DDXPlus records, which are a subset
+of the published release and are described in data/raw/README.md.
 """
 
 from __future__ import annotations
 
 import hashlib
-import json
 import sys
 import urllib.request
 from pathlib import Path
@@ -20,10 +22,10 @@ RAW = ROOT / "data" / "raw"
 MANIFEST = RAW / "CHECKSUMS.sha256"
 
 # DDXPlus (Fansi Tchango et al., 2022), DOI 10.6084/m9.figshare.20043374, CC-BY.
-DDXPLUS_ARTICLE = 20043374
-DDXPLUS_FILES = ("release_evidences.json", "release_conditions.json",
-                 "release_train_patients.zip", "release_validate_patients.zip",
-                 "release_test_patients.zip")
+# ddxplus_train.csv.gz holds 200,000 records of the training split with the two
+# columns the analysis reads. The full splits are at the DOI above.
+DDXPLUS_LOCAL = ("ddxplus_train.csv.gz", "release_conditions.json",
+                 "release_evidences.json")
 
 # PharmacotherapyDB 1.0 (Himmelstein et al., 2016), DOI 10.6084/m9.figshare.3103054, CC0.
 PHARMACOTHERAPYDB = (
@@ -38,6 +40,8 @@ DISEASE_ONTOLOGY = (
     "https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/"
     "v2026-11-30/src/ontology/doid.obo",
 )
+
+DOWNLOADABLE = (PHARMACOTHERAPYDB, DISEASE_ONTOLOGY)
 
 
 def sha256(path: Path) -> str:
@@ -72,34 +76,26 @@ def download(url: str, target: Path) -> None:
     print(f"{target.stat().st_size / 1e6:.1f} MB")
 
 
-def figshare_urls(article: int) -> dict[str, str]:
-    api = f"https://api.figshare.com/v2/articles/{article}/files"
-    with urllib.request.urlopen(api, timeout=120) as r:
-        files = json.loads(r.read())
-    return {f["name"]: f["download_url"] for f in files}
-
-
 def main() -> int:
     RAW.mkdir(parents=True, exist_ok=True)
-    wanted: list[tuple[str, str]] = []
-
-    print(f"[ddxplus] resolving figshare article {DDXPLUS_ARTICLE}")
-    available = figshare_urls(DDXPLUS_ARTICLE)
-    for name in DDXPLUS_FILES:
-        if name not in available:
-            print(f"  missing from the release: {name}", file=sys.stderr)
-            return 2
-        wanted.append((name, available[name]))
-    wanted += [PHARMACOTHERAPYDB, DISEASE_ONTOLOGY]
-
-    print("[download] files already present are not fetched again")
-    for name, url in wanted:
-        target = RAW / name
-        if not target.exists():
-            download(url, target)
-
     recorded = read_manifest()
-    current = {name: sha256(RAW / name) for name, _ in wanted}
+
+    missing_local = [n for n in DDXPLUS_LOCAL if not (RAW / n).exists()]
+    if missing_local:
+        print("[ddxplus] these files are part of the repository but are not present: "
+              + ", ".join(missing_local), file=sys.stderr)
+        print("restore them from the repository, or see data/raw/README.md for the "
+              "DOI of the published release", file=sys.stderr)
+        return 2
+
+    for name, url in DOWNLOADABLE:
+        if not (RAW / name).exists():
+            print(f"[download] {name} is absent, fetching it")
+            download(url, RAW / name)
+
+    names = list(DDXPLUS_LOCAL) + [n for n, _ in DOWNLOADABLE]
+    current = {n: sha256(RAW / n) for n in names}
+
     mismatch = [n for n, d in current.items() if n in recorded and recorded[n] != d]
     if mismatch:
         print("[checksum] these files differ from the recorded version: "
@@ -107,8 +103,11 @@ def main() -> int:
         print("delete them and run again, or update data/raw/CHECKSUMS.sha256 "
               "deliberately if you mean to move to a newer release", file=sys.stderr)
         return 1
-    write_manifest({**recorded, **current})
-    print(f"[checksum] {len(current)} files verified, manifest at {MANIFEST.relative_to(ROOT)}")
+
+    if set(current) - set(recorded):
+        write_manifest({**recorded, **current})
+    print(f"[checksum] {len(current)} files verified against "
+          f"{MANIFEST.relative_to(ROOT)}")
     return 0
 
 

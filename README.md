@@ -51,16 +51,18 @@ them all, keyed by model and training size.
 
 | Source | Use | DOI | Licence |
 |---|---|---|---|
-| DDXPlus (Fansi Tchango et al., 2022) | knowledge table $P(s \mid d)$ and simulation template | [10.6084/m9.figshare.20043374](https://doi.org/10.6084/m9.figshare.20043374) | CC-BY |
+| DDXPlus (Fansi Tchango et al., 2022), 200,000 records of the training split | knowledge table $P(s \mid d)$ and simulation template | [10.6084/m9.figshare.20043374](https://doi.org/10.6084/m9.figshare.20043374) | CC-BY |
 | PharmacotherapyDB 1.0 (Himmelstein et al., 2016) | treatment illustration | [10.6084/m9.figshare.3103054](https://doi.org/10.6084/m9.figshare.3103054) | CC0 1.0 |
 | Human Disease Ontology, release 2026-11-30 | resolves each ICD-10 code to a Disease Ontology identifier | [10.5281/zenodo.24700058](https://doi.org/10.5281/zenodo.24700058) | CC0 1.0 |
 
 DDXPlus records are synthetic. Every patient in it was generated from a medical
 knowledge base, so no individual-level human data enters this study at any
 point. Only the symptom evidences are used, because the likelihood of the paper
-is a likelihood over symptoms; categorical and multi-choice symptoms are
-collapsed to present or absent so that every column is binary and no symptom is
-dropped. The knowledge table is the per-pathology mean of each symptom column,
+is a likelihood over symptoms, and of those only the 96 binary ones. The
+categorical and multi-choice evidences qualify a symptom rather than assert one,
+recording where a pain is felt and how it is characterized, so a patient who
+reports pain answers them almost by definition and including them would set most
+entries of the knowledge table to one. The knowledge table is the per-pathology mean of each symptom column,
 so it states how often each symptom accompanies each pathology.
 
 The treatment ranking is an illustration of how uncertainty propagates.
@@ -76,14 +78,22 @@ git clone https://github.com/waganAsif/adaptive-knowledge-data-pooling.git
 cd adaptive-knowledge-data-pooling
 pip install -r requirements.txt
 
-python scripts/fetch_data.py            # downloads the sources, records checksums
-python scripts/run_all.py               # full run, 10 repetitions
+python scripts/fetch_data.py            # verifies data/raw against CHECKSUMS.sha256
+python scripts/run_all.py               # full run, 10 repetitions, about 14 minutes
 python scripts/run_all.py --quick       # 2 repetitions, smoke test
-python -m pytest -q                     # unit tests (needs pytest; no download required)
+python -m pytest -q                     # unit tests
 ```
 
-Or open `notebooks/reproduce_paper.ipynb` in Jupyter and run all cells. All
-seeds are fixed, so the outputs match the committed files in `results/`.
+Or open `notebooks/reproduce_paper.ipynb` in Jupyter and run all cells.
+
+Every input is in `data/raw`, so nothing is downloaded. All seeds are fixed, so
+`python scripts/run_all.py` on the pinned package versions in
+`requirements.txt` reproduces the committed files in `results/`. The versions
+the committed results were produced with are recorded in
+`results/run_environment.json`. Scikit-learn does not guarantee identical
+numerical output across versions, so the two scikit-learn baselines, logistic
+regression and gradient boosting, are reproduced exactly only with the pinned
+version.
 
 `scripts/build_disease_map.py` regenerates the pathology-to-Disease-Ontology
 candidates used by the treatment illustration; the reviewed result is tracked at
@@ -163,4 +173,7 @@ See `CITATION.cff`. Until the paper is published, please cite the repository.
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data files keep their original licences.
+Code: MIT (see `LICENSE`). The input files in `data/raw` are redistributed
+under their own licences, CC-BY for DDXPlus and CC0 1.0 for PharmacotherapyDB
+and the Disease Ontology, with every source and DOI listed in
+`data/raw/README.md`. The MIT licence covers the code only.

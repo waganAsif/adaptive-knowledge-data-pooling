@@ -59,11 +59,12 @@ def reliability_bins(p, y, n_bins=10):
 def paired_test(a, b):
     """Wilcoxon signed-rank test on paired per-repetition scores.
 
-    Returns (mean difference a - b, p-value). If all differences are zero the
-    p-value is 1.
+    Returns (mean difference a - b, W statistic, number of pairs, p-value). If
+    all differences are zero the statistic is 0 and the p-value is 1.
     """
     a, b = np.asarray(a, float), np.asarray(b, float)
     d = a - b
     if np.allclose(d, 0):
-        return float(d.mean()), 1.0
-    return float(d.mean()), float(wilcoxon(a, b, zero_method="zsplit").pvalue)
+        return float(d.mean()), 0.0, int(d.size), 1.0
+    res = wilcoxon(a, b, zero_method="zsplit")
+    return float(d.mean()), float(res.statistic), int(d.size), float(res.pvalue)
